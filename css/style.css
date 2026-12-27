@@ -376,3 +376,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 calc(34px + max(env(safe-
   .reveal{animation:none}
   .med-stack,.med-layer{transition:none}
 }
+
+.skip{position:absolute;left:-999px;z-index:1000;padding:10px 16px;background:#fff;color:#000}
+.skip:focus{left:8px;top:8px}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:3px}
