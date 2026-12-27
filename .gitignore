@@ -1,0 +1,16 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs & temp
+*.log
+*.tmp
+
+# Dependencies (none required — vanilla HTML/CSS/JS)
+node_modules/
+
+# Local sync metadata (never publish)
+*.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json.tmp-*
